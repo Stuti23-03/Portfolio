@@ -1,0 +1,80 @@
+<!--
+Source - https://stackoverflow.com/q
+Posted by Ivan Parra, modified by community. See post 'Timeline' for change history
+Retrieved 2025-12-28, License - CC BY-SA 4.0
+-->
+
+<div
+  class="
+    text-center
+    my-5
+    px-5
+    d-flex
+    align-items-center
+    justify-content-between
+    slider-container
+  "
+>
+  <div class="slider-item">
+    <i
+      class="
+        icon-circle
+        fs-16 fs-md-20
+        d-inline-block
+        text-gray-300
+      "
+    ></i>
+    <p class="m-0 font-RobotoBold1 fs-10 fs-md-12 mt-2">
+      Selecciona <br />
+      cantidad
+    </p>
+  </div>
+  <div>
+    <i
+      class="
+        icon-circle
+        fs-16 fs-md-20
+        d-inline-block
+        text-gray-300
+      "
+    ></i>
+    <p class="m-0 font-RobotoBold1 fs-10 fs-md-12 mt-2">
+      Selecciona <br />
+      destino
+    </p>
+  </div>
+  <div>
+    <i
+      class="
+        icon-circle
+        fs-16 fs-md-20
+        d-inline-block
+        text-gray-300
+      "
+    ></i>
+    <p class="m-0 font-RobotoBold1 fs-10 fs-md-12 mt-2">
+      Confirma <br />
+      transferencia
+    </p>
+  </div>
+</div>
+
+.slider-container {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em;
+  overflow: hidden;
+}
+
+.slider-container::before {
+  position: absolute;
+  top: calc(50% - 20px);
+  right: 0;
+  left: 0;
+  Content: "";
+  Background-color: grey;
+  height: 1px;
+  z-index: -1;
+}
